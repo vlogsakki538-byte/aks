@@ -1,0 +1,6 @@
+{
+  "name": "GTA Chitrakoot",
+  "description": "A 3D realistic open-world action and driving game set in Chitrakoot Dham Karwi, Uttar Pradesh, India — featuring real landmarks, Mandakini River, Indian vehicles, day-night cycle, living traffic, and missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
